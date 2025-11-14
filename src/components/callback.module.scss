@@ -1,0 +1,56 @@
+@import "../styles/variables";
+
+.container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: $green;
+  color: white;
+  border-radius: $radiusblock;
+  height: 550px;
+  overflow: hidden;
+  @include padding-block(2);
+  @media (max-width: $tablet) {
+    height: 350px;
+  }
+  @media (max-width: $mobile) {
+    height: auto;
+    padding-top: 40px;
+  }
+  .info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    max-width: 600px;
+    @media (max-width: $tablet) {
+      padding-right: 150px;
+    }
+    @media (max-width: $mobile) {
+      padding-right: 0px;
+      gap: 10px;
+    }
+    .action {
+      width: 100%;
+      max-width: 300px;
+      margin-top: 15px;
+      @media (max-width: $mobile) {
+        width: 100%;
+        margin-top: 30px;
+      }
+    }
+  }
+  .background {
+    position: absolute;
+    height: 100%;
+    right: -100px;
+    width: 70vw;
+    max-width: 1200px;
+    pointer-events: none;
+    @media (max-width: $mobile) {
+      opacity: 0.15;
+      width: 550px;
+    }
+  }
+}

@@ -1,0 +1,188 @@
+@import "variables";
+
+.section {
+  margin-bottom: 80px;
+  @media (max-width: $tablet) {
+    margin-bottom: 50px;
+  }
+  &.margintop {
+    margin-top: 130px;
+    @media (max-width: $tablet) {
+      margin-top: 80px;
+    }
+    @media (max-width: $mobile) {
+      margin-top: 20px;
+    }
+  }
+}
+
+.container {
+  width: 100%;
+  max-width: 1600px;
+  margin: 0 auto;
+  padding: 0 50px;
+  @media (max-width: $tablet) {
+    padding: 0 20px;
+  }
+}
+
+.button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  width: 100%;
+  gap: 12px;
+  padding: 0px 25px;
+  font-weight: 400;
+  border-radius: 10px;
+  line-height: 1;
+  transition: all 0.4s;
+  transition-timing-function: cubic-bezier(0, 0, 0, 1);
+  white-space: nowrap;
+  @media (max-width: $tablet) {
+    height: 45px;
+  }
+  @media (max-width: $mobile) {
+    padding: 0px 15px;
+  }
+  .icon {
+    width: 18px;
+    height: 18px;
+  }
+  &.green {
+    background-color: $green;
+    color: white;
+    @media (hover: hover) {
+      &:hover,
+      &:active {
+        box-shadow:
+          0 0 0 2px white,
+          0 0 0 4px $green;
+      }
+    }
+    @media (hover: none) {
+      &:active {
+        box-shadow:
+          0 0 0 2px white,
+          0 0 0 4px $green;
+      }
+    }
+  }
+  &.orange {
+    background-color: white;
+    color: $darkorange;
+    @media (hover: hover) {
+      &:hover,
+      &:active {
+        box-shadow:
+          0 0 0 2px $orange,
+          0 0 0 4px white;
+      }
+    }
+    @media (hover: none) {
+      &:active {
+        box-shadow:
+          0 0 0 2px $orange,
+          0 0 0 4px white;
+      }
+    }
+  }
+  &.white {
+    background-color: white;
+    color: $green;
+    @media (hover: hover) {
+      &:hover,
+      &:active {
+        box-shadow:
+          0 0 0 2px $green,
+          0 0 0 4px white;
+      }
+    }
+    @media (hover: none) {
+      &:active {
+        box-shadow:
+          0 0 0 2px $green,
+          0 0 0 4px white;
+      }
+    }
+  }
+  &.border {
+    border: 1px solid $green;
+    color: $green;
+    @media (hover: hover) {
+      &:hover,
+      &:active {
+        box-shadow:
+          0 0 0 3px white,
+          0 0 0 4px $green;
+      }
+    }
+    @media (hover: none) {
+      &:active {
+        box-shadow:
+          0 0 0 3px white,
+          0 0 0 4px $green;
+      }
+    }
+  }
+  &.nonactive {
+    background-color: $gray;
+    pointer-events: none;
+    transition: bacground-color 0.3s;
+  }
+  &.loading {
+    background-color: white;
+    border: 1px solid $green;
+    color: $green;
+    pointer-events: none;
+    transition: bacground-color 0.3s;
+  }
+  &.transparent {
+    color: currentColor;
+    &::after {
+      position: absolute;
+      content: "";
+      bottom: 0;
+      left: 20px;
+      right: 20px;
+      height: 1px;
+      opacity: 0;
+      background-color: currentColor;
+      transition: all 0.4s;
+      transition-timing-function: cubic-bezier(0, 0, 0, 1);
+    }
+    @media (hover: hover) {
+      &:hover,
+      &:active {
+        color: $green;
+        &::after {
+          opacity: 1;
+          transform: translateY(-8px);
+        }
+      }
+    }
+    @media (hover: none) {
+      &:active {
+        color: $green;
+        &::after {
+          opacity: 1;
+          transform: translateY(-8px);
+        }
+      }
+    }
+  }
+}
+
+.line {
+  height: 1px;
+  width: 100%;
+  background-color: #a8abac;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  @media (max-width: $tablet) {
+    margin-top: 15px;
+    margin-bottom: 30px;
+  }
+}

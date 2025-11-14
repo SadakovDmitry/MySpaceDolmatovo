@@ -1,0 +1,301 @@
+@import "../styles/variables";
+
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 100;
+  display: none;
+  &.visible {
+    display: block;
+  }
+  .story {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    .slide {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      opacity: 0;
+      align-items: flex-start;
+      justify-content: flex-end;
+      transition: all 0.4s;
+      &.visible {
+        opacity: 1;
+      }
+      video {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+        object-position: right bottom;
+        @media (max-width: $mobile) {
+          object-position: left bottom;
+        }
+      }
+      .hidden {
+        opacity: 0;
+      }
+      .text {
+        position: absolute;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        width: 100%;
+        max-width: 380px;
+        bottom: 88px;
+        left: 20px;
+        color: white;
+        z-index: 5;
+        @media (max-width: $mobile) {
+          left: 10px;
+          bottom: 38px;
+        }
+        p {
+          color: #ebebeb;
+        }
+        span {
+          color: white;
+          font-weight: 500;
+        }
+        .title {
+          display: none;
+          @media (max-width: $mobile) {
+            display: block;
+            font-size: 1.2rem;
+            font-weight: 600;
+            color: white;
+          }
+        }
+      }
+      .background {
+        &.transparent {
+          background-image: none;
+        }
+        &::after {
+          content: "";
+          position: absolute;
+          top: 0px;
+          left: 0px;
+          width: 100%;
+          height: 100%;
+          background-image: linear-gradient(rgba(0, 0, 0, 0) 42.33%, rgba(0, 0, 0, 0.8) 100%);
+          @media (max-width: $mobile) {
+            background-image: linear-gradient(
+              rgba(0, 0, 0, 0.4) 0.07%,
+              rgba(0, 0, 0, 0) 0.08%,
+              rgba(0, 0, 0, 0) 27.4%,
+              rgba(0, 0, 0, 0.03) 49.84%,
+              rgba(0, 0, 0, 0.76) 81.66%
+            );
+          }
+        }
+      }
+    }
+  }
+}
+
+.pagination {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 8;
+  .prev,
+  .next {
+    width: 35%;
+    height: 100%;
+  }
+}
+
+.navigate {
+  position: absolute;
+  bottom: 50px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  z-index: 10;
+  transition: all 0.3s;
+  @media (max-width: $mobile) {
+    left: 10px;
+    right: 10px;
+    bottom: 5px;
+  }
+  .item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 34px;
+    width: 100%;
+    cursor: pointer;
+    &:not(.active):hover .line {
+      background-color: rgba($color: white, $alpha: 0.5);
+    }
+    &.active {
+      width: 190%;
+      .line {
+        background-color: rgba($color: white, $alpha: 0.5);
+        .progress {
+          display: block;
+        }
+      }
+    }
+    .line {
+      position: relative;
+      height: 4px;
+      width: 100%;
+      border-radius: 2px;
+      overflow: hidden;
+      background-color: rgba($color: white, $alpha: 0.25);
+      transition: background-color 0.3s ease-in-out;
+      .progress {
+        display: none;
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 0%;
+        height: 100%;
+        background-color: white;
+      }
+    }
+    .title {
+      position: absolute;
+      color: white;
+      top: calc(100% - 5px);
+      left: 0px;
+      font-size: 12px;
+      line-height: 16px;
+      font-weight: 500;
+      opacity: 0;
+      transition-property: opacity;
+      transition-delay: 0s;
+      transition-duration: 0.2s;
+      pointer-events: none;
+      @media (max-width: $mobile) {
+        display: none;
+      }
+      &.active {
+        opacity: 1;
+        transition-delay: 0.3s;
+        transition-duration: 0.4s;
+      }
+    }
+  }
+}
+
+.settings {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  background-color: rgba($color: white, $alpha: 0.5);
+  border-radius: calc($radiusblock / 2);
+  padding: 4px;
+  z-index: 10;
+  @media (max-width: $tablet) {
+    top: 10px;
+    right: 10px;
+  }
+  @media (max-width: $mobile) {
+    top: 5px;
+    right: 5px;
+  }
+  &:nth-child(2) {
+    opacity: 0;
+  }
+}
+
+.loader {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: #333;
+  color: white;
+  gap: 20px;
+  z-index: -2;
+  .figure {
+    display: block;
+    position: relative;
+    height: 32px;
+    width: 125px;
+    box-sizing: border-box;
+    overflow: hidden;
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 4px;
+      width: 24px;
+      height: 24px;
+      animation: ballbns 3s ease-in-out infinite;
+    }
+  }
+}
+
+.button {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: calc($radiusblock / 2) - 2;
+  width: 44px;
+  height: 44px;
+  background-color: $lightgray;
+  color: #333;
+  transition: all 0.3s;
+
+  @media (hover: hover) {
+    &:hover,
+    &:active {
+      background-color: white;
+    }
+  }
+  @media (hover: none) {
+    &:active {
+      background-color: white;
+    }
+  }
+  .icon {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+@keyframes ballbns {
+  0% {
+    left: 0;
+    transform: translateX(-100%) rotate(0deg);
+    border-radius: 0;
+    background: white;
+  }
+  100% {
+    left: 150%;
+    transform: translateX(0%) rotate(360deg);
+    border-radius: 50%;
+    background: white;
+  }
+}

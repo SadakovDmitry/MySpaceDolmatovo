@@ -1,0 +1,75 @@
+@import "../../styles/variables";
+
+.container {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  width: 100%;
+  min-height: calc(100vh - 100px);
+  z-index: 5;
+  overflow: hidden;
+  @media (max-width: $mobile) {
+    min-height: 150vw;
+  }
+  &.wide {
+    min-height: auto;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    border-bottom: 1px solid $lightgray;
+  }
+}
+
+.loader {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: white;
+  gap: 20px;
+  z-index: 1;
+  color: $green;
+  transition: all 0.3s;
+  &.hidden {
+    opacity: 0;
+    pointer-events: none;
+  }
+  .figure {
+    display: block;
+    position: relative;
+    height: 32px;
+    width: 125px;
+    box-sizing: border-box;
+    overflow: hidden;
+
+    &::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 4px;
+      width: 24px;
+      height: 24px;
+      background: $green;
+      animation: ballbns 3s ease-in-out infinite;
+    }
+  }
+}
+
+@keyframes ballbns {
+  0% {
+    left: 0;
+    transform: translateX(-100%) rotate(0deg);
+    border-radius: 0;
+  }
+  100% {
+    left: 150%;
+    transform: translateX(0%) rotate(360deg);
+    border-radius: 50%;
+  }
+}

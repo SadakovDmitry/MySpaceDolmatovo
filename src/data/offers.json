@@ -1,0 +1,225 @@
+[
+    {
+        "name": "Флора",
+        "heading": "Купить готовый дом<br/>с отделкой в 20 км<br/>от МКАД за 15 млн",
+        "deadlines": {
+            "exists": false,
+            "text": "Дата сдачи поселка — <span>ноябрь 2024</span>"
+        },
+        "path": "Все коммуникации включены",
+        "slug": "flora",
+        "priority": true,
+        "map": "https://yandex.ru/map-widget/v1/?um=constructor%3A9d1cb09b7e7d506aea7bcc076c23b4a6ebc668ecd7d91017fa790a473f189cee&amp;source=constructor",
+        "previewCard": "../images/offers/flora/previewcard.jpg",
+        "presentation": "/pdf/flora.pdf",
+        "promovideo": "/video/flora/promo.mp4",
+        "story": {
+            "desktop": [
+                "/video/flora/1.mp4",
+                "/video/flora/2.mp4"
+            ],
+            "mobile": [
+                "/video/flora/1m.mp4",
+                "/video/flora/2m.mp4"
+            ],
+            "info": [
+                {
+                    "title": "Участок",
+                    "text": "<p><span>Площадь:</span> 25 га<br/><span>Количество участков:</span> 195<br/><span>Площадь участков:</span> от 10 до 25 соток<br/>90 км от МКАД по Ярославскому шоссе</p>"
+                },
+                {
+                    "title": "Дома",
+                    "text": "<p>4 Проекта домов<br/><span>Площадь домов:</span> от 140 до 175 м2<br/><span>Коммуникации:</span> газ, водоснабжение<br/><span>Комплектация:</span> White box</p>"
+                },
+                {
+                    "title": "Материалы",
+                    "text": "<p>Ленточный фундамент с армированием<br/><span>Стеновой материал:</span> брус 150х150 мм<br/><span>Кровля:</span> металлочерепица</p>"
+                }
+            ]
+        },
+        "about": {
+            "title": "Флора",
+            "text": "Посёлок для круглогодичного проживания и отдыха общей площадью 10 га находится в 20 км от Москвы по Ярославскому шоссе. Посёлок будет включать в себя 9 индивидуальных земельных участков площадью от 6 до 12 соток с домами от 120 до 200 м2."
+        },
+        "blockOne": {
+            "title": "Флора<br/>10га площади",
+            "subtitle": "20км от Москвы / 5 мин от ЖД станции  «Детская»",
+            "photo": [
+                "../images/offers/flora/9.jpg",
+                "../images/offers/flora/2.jpg",
+                "../images/offers/flora/12.jpg",
+                "../images/offers/flora/5.jpg",
+                "../images/offers/flora/11.jpg"
+            ]
+        },
+        "blockTwo": {
+            "first": {
+                "title": "Готовые дома",
+                "subtitle": "Идеальный вариант для семейной жизни!",
+                "text": "Новые загородные дома в поселке Флора имеют площадь от 140 до 160 м2. Предназначены как для небольшой семьи, так и приема гостей.",
+                "photo": "../images/offers/flora/10.jpg"
+            },
+            "second": {
+                "title": "Инфраструктура",
+                "subtitle": "Комфортные условия для проживания",
+                "text": "Сочетание комфорта загородной жизни с полноценной инфраструктурой города. В шаговой доступности в городе Ивантеевка расположены магазины, рестораны, школы, детские сады и спортивный комплекс. «Флора» — идеальная локация для дома современного и активного человека.",
+                "photo": "../images/offers/flora/8.jpg"
+            }
+        },
+        "blockThree": {
+            "title": "Расположение",
+            "text": "Поселок находится в 20 км от Москвы и в пешей доступности до железнодорожной станции «Детская». За 5 минут вы сможете добраться до станции и в течение часа быть уже в центре Москвы на Ярославском вокзале.",
+            "map": "../images/offers/flora/map.jpg"
+        }
+    },
+    {
+        "name": "Долматово",
+        "heading": "Долматово<br/>35 га площади",
+        "deadlines": {
+            "exists": false,
+            "text": ""
+        },
+        "path": "90км от Москвы / 7 мин от ЖД станции «Струнино»",
+        "slug": "dolmatovo",
+        "priority": false,
+        "map": "https://yandex.ru/map-widget/v1/?um=constructor%3A9d1cb09b7e7d506aea7bcc076c23b4a6ebc668ecd7d91017fa790a473f189cee&amp;source=constructor",
+        "previewCard": "../images/offers/dolmatovo/previewcard.jpg",
+        "presentation": "/pdf/dolmatovo.pdf",
+        "promovideo": "/video/dolmatovo/promo.mp4",
+        "story": {
+            "desktop": [
+                "/video/dolmatovo/1.mp4",
+                "/video/dolmatovo/2.mp4",
+                "/video/dolmatovo/3.mp4"
+            ],
+            "mobile": [
+                "/video/dolmatovo/1m.mp4",
+                "/video/dolmatovo/2m.mp4",
+                "/video/dolmatovo/3m.mp4"
+            ],
+            "info": [
+                {
+                    "title": "Участок",
+                    "text": "<p><span>Площадь:</span> 35 га<br/><span>Количество участков:</span> 217<br/><span>Площадь участков:</span> от 10 до 125 соток<br/>90 км от МКАД по Ярославскому шоссе</p>"
+                },
+                {
+                    "title": "Дома",
+                    "text": "<p>4 Проекта домов<br/><span>Площадь домов:</span> от 140 до 175 м2<br/><span>Коммуникации:</span> газ, водоснабжение<br/><span>Комплектация:</span> White box</p>"
+                },
+                {
+                    "title": "Материалы",
+                    "text": "<p>Ленточный фундамент с армированием<br/><span>Стеновой материал:</span> брус 150х150 мм<br/><span>Кровля:</span> металлочерепица</p>"
+                }
+            ]
+        },
+        "about": {
+            "title": "Долматово",
+            "text": "Коттеджный посёлок для круглогодичного проживанияи отдыха общей площадью 35 га, находится в экологически чистом местев 90 км от Москвы по Ярославскому шоссе.Посёлок включает в себя 217 индивидуальных земельных участковплощадью от 10 до 125 соток."
+        },
+        "blockOne": {
+            "title": "Готовый дом с отделкой от МКАД за 6,5 млн ₽",
+            "subtitle": "Все коммуникации включены",
+            "photo": [
+                "../images/offers/dolmatovo/1.jpg",
+                "../images/offers/dolmatovo/2.jpg",
+                "../images/offers/dolmatovo/3.jpg",
+                "../images/offers/dolmatovo/4.jpg",
+                "../images/offers/dolmatovo/5.jpg"
+            ]
+        },
+        "blockTwo": {
+            "first": {
+                "title": "Готовые дома",
+                "subtitle": "Идеальный вариант для семейной жизни!",
+                "text": "Новые загородные дома в поселке Долматово имеют площадь от 95 до 300 квадратных метров. Предназначены как для небольшой семьи, так и для комфортного проживания внушительной компании.",
+                "photo": "../images/offers/dolmatovo/6.jpg"
+            },
+            "second": {
+                "title": "Инфраструктура",
+                "subtitle": "Комфортные условия для проживания!",
+                "text": "На территории организованы прогулочные зоны, детские площадки, зона для занятия спортом и православная часовня. Отличные живописные места для рыбалки и охоты рядом.",
+                "photo": "../images/offers/dolmatovo/7.jpg"
+            }
+        },
+        "blockThree": {
+            "title": "Расположение",
+            "text": "Поселок находится в 90 км от Москвы и в непосредственной близости от жемчужины «Золотого кольца» — города Александров со знаменитой Александровской слободой Ивана Грозного.<br/><br/>Удобное железнодорожное сообщение — за 7 минут вы сможете добраться до станции «Струнино» и в течение 2 часов быть уже в центре Москвы на Ярославском вокзале.",
+            "map": "../images/offers/dolmatovo/map.jpg"
+        }
+    },
+    {
+        "name": "Новый мир",
+        "heading": "Новый мир<br/>25 га площади",
+        "deadlines": {
+            "exists": false,
+            "text": ""
+        },
+        "path": "90км от Москвы / 30 мин до Сергиев-Посада",
+        "slug": "newworld",
+        "priority": false,
+        "map": "https://yandex.ru/map-widget/v1/?um=constructor%3A9d1cb09b7e7d506aea7bcc076c23b4a6ebc668ecd7d91017fa790a473f189cee&amp;source=constructor",
+        "previewCard": "../images/offers/newworld/previewcard.jpg",
+        "presentation": "/pdf/newworld.pdf",
+        "promovideo": "/video/newworld/promo.mp4",
+        "story": {
+            "desktop": [
+                "/video/newworld/1.mp4",
+                "/video/newworld/2.mp4",
+                "/video/newworld/3.mp4"
+            ],
+            "mobile": [
+                "/video/newworld/1m.mp4",
+                "/video/newworld/2m.mp4",
+                "/video/newworld/3m.mp4"
+            ],
+            "info": [
+                {
+                    "title": "Участок",
+                    "text": "<p><span>Площадь:</span> 25 га<br/><span>Количество участков:</span> 195<br/><span>Площадь участков:</span> от 10 до 25 соток<br/>90 км от МКАД по Ярославскому шоссе</p>"
+                },
+                {
+                    "title": "Дома",
+                    "text": "<p>4 Проекта домов<br/><span>Площадь домов:</span> от 140 до 175 м2<br/><span>Коммуникации:</span> газ, водоснабжение<br/><span>Комплектация:</span> White box</p>"
+                },
+                {
+                    "title": "Материалы",
+                    "text": "<p>Ленточный фундамент с армированием<br/><span>Стеновой материал:</span> брус 150х150 мм<br/><span>Кровля:</span> металлочерепица</p>"
+                }
+            ]
+        },
+        "about": {
+            "title": "Новый мир",
+            "text": "Дома от 6.5 млн рублей, площадь поселка 25 га, всего 195 объектов, участки от 10 до 25 соток."
+        },
+        "blockOne": {
+            "title": "Готовый дом с отделкой от МКАД за 6,5млн ₽",
+            "subtitle": "Все коммуникации включены",
+            "photo": [
+                "../images/offers/newworld/1.jpg",
+                "../images/offers/newworld/2.jpg",
+                "../images/offers/newworld/3.jpg",
+                "../images/offers/newworld/4.jpg",
+                "../images/offers/newworld/5.jpg"
+            ]
+        },
+        "blockTwo": {
+            "first": {
+                "title": "Готовые дома",
+                "subtitle": "Идеальный вариант для семейной жизни!",
+                "text": "На территории организованы детская площадка, зона для занятия спортом и пруд. В шаговой доступности продуктовый магазин \"Пятерочка\".",
+                "photo": "../images/offers/newworld/6.jpg"
+            },
+            "second": {
+                "title": "Инфраструктура",
+                "subtitle": "Комфортные условия для проживания!",
+                "text": "Отличные живописные места для рыбалки и охоты рядом.",
+                "photo": "../images/offers/newworld/7.jpeg"
+            }
+        },
+        "blockThree": {
+            "title": "Расположение",
+            "text": "Поселок находится в 90 км от Москвы и в непосредственной близости от жемчужины «Золотого кольца» — города Александров со знаменитой Александровской слободой Ивана Грозного.<br/><br/>Удобное автобусное сообщение — за 30 минут вы сможете добраться до города Сергиев-Посада и в течение 2 часов быть уже в центре Москвы на Ярославском вокзале.",
+            "map": "../images/offers/newworld/map.jpg"
+        }
+    }
+]

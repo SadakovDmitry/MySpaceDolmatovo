@@ -1,0 +1,192 @@
+@import "~/src/styles/variables";
+
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 50;
+  padding-left: 70px;
+  padding-right: 70px;
+  transition: all 0.6s;
+  transition-timing-function: cubic-bezier(0, 0, 0, 1);
+  @media (max-width: $tablet) {
+    padding: 0;
+    transition: none;
+    bottom: 0;
+    top: auto;
+  }
+  &.pressup {
+    padding-left: 0px;
+    padding-right: 0px;
+
+    @media (max-width: $tablet) {
+      background-color: transparent;
+    }
+
+    .content {
+      transform: translateY(0px);
+      background-color: rgba($color: $white, $alpha: 0.8);
+      backdrop-filter: blur(6px);
+      @media (max-width: $tablet) {
+        background-color: rgba($color: white, $alpha: 0.75);
+        backdrop-filter: blur(4px);
+      }
+      .wrap {
+        background-color: transparent;
+        max-width: 1600px;
+        border-radius: 0px;
+        padding: 0 50px;
+        @media (max-width: $tablet) {
+          padding: 0px 20px;
+        }
+      }
+    }
+  }
+  .content {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    transform: translateY(25px);
+    margin: 0 auto;
+    transition: all 0.6s;
+    transition-timing-function: cubic-bezier(0, 0, 0, 1);
+    @media (max-width: $tablet) {
+      transition: none;
+      transform: none;
+      background-color: rgba($color: white, $alpha: 0.75);
+      backdrop-filter: blur(4px);
+    }
+    .wrap {
+      display: flex;
+      justify-content: space-between;
+      border-radius: $radiusblock;
+      padding: 0 25px;
+      padding-right: 12px;
+      width: 100%;
+      max-width: 1480px;
+      transition: all 0.6s;
+      transition-timing-function: cubic-bezier(0, 0, 0, 1);
+      background-color: $lightgray;
+
+      @media (max-width: $tablet) {
+        padding: 0 20px;
+        background-color: transparent;
+        transition: none;
+        transform: none;
+        border-radius: $radiusblock;
+      }
+      .home {
+        padding: 8px 0px;
+        height: 66px;
+        @media (max-width: $tablet) {
+          padding: 6px 0px;
+          height: 64px;
+        }
+        svg {
+          width: auto;
+        }
+      }
+      .links,
+      .contacts {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        @media (max-width: $tablet) {
+          display: none;
+        }
+        .item {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+      .mobilenav {
+        display: none;
+        @media (max-width: $tablet) {
+          display: flex;
+          align-items: center;
+          gap: 15px;
+        }
+        .menu {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          gap: 8px;
+          height: 45px;
+          width: 65px;
+          padding: 5px;
+          background-color: $green;
+          border-radius: 10px;
+          color: white;
+          &.show {
+            .open {
+              display: none;
+            }
+            .close {
+              display: block;
+            }
+          }
+          .close {
+            display: none;
+          }
+          .open,
+          .close {
+            width: 25px;
+            height: 25px;
+          }
+        }
+      }
+    }
+  }
+}
+
+.mobiledetail {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 25;
+
+  background-color: rgba($color: white, $alpha: 0.85);
+  backdrop-filter: blur(4px);
+
+  overflow: auto;
+  .wrap {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 100%;
+    gap: 25px;
+    padding: 50px 30px;
+    padding-bottom: 100px;
+    .block {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      h2 {
+        margin-bottom: 10px;
+      }
+      .link {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        border-radius: 10px;
+        height: 35px;
+        .icon {
+          display: none;
+          width: 16px;
+          height: 16px;
+        }
+        &.active {
+          color: $green;
+          .icon {
+            display: block;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,95 @@
+@import "../../styles/variables";
+
+.container {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    align-items: flex-start;
+    flex-direction: column;
+    z-index: 2;
+    width: 100%;
+    height: auto;
+    border-radius: $radiusblock;
+    background-color: $lightgray;
+    will-change: auto;
+    &:hover .header .author .name {
+        color: $green;
+    }
+    &:hover .media img {
+        transform: scale(1.025);
+    }
+    &:hover .media svg {
+        transform: scale(0.95);
+        opacity: 1;
+    }
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+    padding: 15px 20px;
+    border-radius: $radiusblock;
+
+    .author {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        .name {
+            font-weight: 400;
+            max-height: 1.4rem;
+            overflow: hidden;
+            text-align: start;
+            transition: all 0.3s;
+        }
+        .date {
+            font-size: 0.9rem;
+            opacity: 0.85;
+            font-weight: 350;
+        }
+    }
+    .open {
+        color: $green;
+        width: 18px;
+        height: 18px;
+        opacity: 0;
+        transition: all 0.4s;
+    }
+}
+
+.info {
+    display: block;
+    padding: 15px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.media {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    aspect-ratio: 7/4;
+    border-radius: $radiusblock $radiusblock 0px 0px;
+    overflow: hidden;
+    .preview {
+        width: 100%;
+        height: 100%;
+        img {
+            transition: transform 0.5s cubic-bezier(0.2, 0.47, 0.46, 1);
+        }
+    }
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin: 15px;
+    margin-left: 20px;
+    margin-top: 0px;
+}

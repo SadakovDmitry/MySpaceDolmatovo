@@ -1,0 +1,311 @@
+@import "../styles/variables";
+
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 25px 50px;
+  @media (max-width: $tablet) {
+    padding: 10px;
+  }
+  .block {
+    position: relative;
+    z-index: 5;
+    overflow: hidden;
+    background-color: white;
+    border-radius: $radiusblock;
+    height: 100%;
+    max-height: 575px;
+
+    @media (max-width: $mobile) {
+      max-height: none;
+      background-color: transparent;
+
+      display: flex;
+      align-items: center;
+    }
+    .content {
+      display: grid;
+      grid-template-columns: 5fr 4fr;
+      height: 100%;
+      width: 100%;
+      max-width: 1000px;
+      overflow-y: auto;
+      &::-webkit-scrollbar {
+        display: none;
+      }
+      @media (max-width: $tablet) {
+        max-height: 600px;
+      }
+      @media (max-width: $mobile) {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-around;
+        max-height: none;
+        height: auto;
+        background-color: white;
+        border-radius: $radiusblock;
+      }
+
+      .close {
+        position: absolute;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        top: 25px;
+        right: 30px;
+        width: 45px;
+        height: 45px;
+        z-index: 10;
+        border-radius: $radiusblock;
+        @media (max-width: $tablet) {
+          top: 10px;
+          right: 10px;
+        }
+        .icon {
+          width: 25px;
+          height: 25px;
+        }
+      }
+    }
+  }
+}
+
+.contact {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px;
+  @media (max-width: $mobile) {
+    gap: 35px;
+    padding: 35px 25px;
+  }
+  .head {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 350px;
+  }
+  .form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    .checkbox {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      height: 40px;
+      width: 100%;
+      margin-bottom: 15px;
+
+      &.checked .box {
+        border: 2px solid rgba($color: #333, $alpha: 1);
+        .icon {
+          opacity: 1;
+          transform: scale(1);
+        }
+      }
+      .box {
+        width: 25px;
+        height: 25px;
+        padding: 1px;
+        border: 2px solid rgba($color: #333, $alpha: 0.5);
+        transition: border 0.5s;
+        .icon {
+          width: 100%;
+          height: 100%;
+          opacity: 0;
+          transform: scale(0.9);
+          transition: all 0.3s;
+        }
+      }
+      .label {
+        width: 100%;
+        text-align: left;
+      }
+    }
+
+    .input {
+      position: relative;
+      display: flex;
+      align-items: center;
+
+      & > input {
+        display: block;
+        height: auto;
+        width: 100%;
+        padding: 10px 15px;
+        font-weight: 400;
+        background-color: transparent;
+        border: 1px solid rgba($color: #333, $alpha: 0.35);
+        text-align: left;
+        border-radius: 0;
+        transition: all 0.5s cubic-bezier(0, 0, 0, 1);
+        &:active,
+        &:checked,
+        &:focus,
+        &:valid {
+          border: 1px solid rgba($color: #333, $alpha: 1);
+        }
+      }
+
+      .label {
+        position: absolute;
+        top: 0;
+        left: 0;
+        display: flex;
+        align-items: center;
+        padding: 10px 15px;
+        height: 100%;
+        width: 100%;
+        pointer-events: none;
+        transition: all 0.6s;
+        transition-timing-function: cubic-bezier(0, 0, 0, 1);
+      }
+      & input:active,
+      & input:checked,
+      & input:focus,
+      & input:valid {
+        margin-top: 25px;
+      }
+      & input:active ~ .label,
+      & input:checked ~ .label,
+      & input:focus ~ .label,
+      & input:valid ~ .label {
+        transform-origin: left;
+        transform: translateY(-22px);
+        padding-left: 0px;
+        font-size: 0.9rem;
+      }
+    }
+    .submit {
+      width: 100%;
+    }
+  }
+}
+
+.answer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 40px;
+  @media (max-width: $mobile) {
+    gap: 35px;
+    padding: 35px 25px;
+  }
+  .complete,
+  .error {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    p {
+      max-width: 350px;
+    }
+    .resultfooter {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      margin-top: 5px;
+      gap: 5px;
+      .back {
+        margin-top: 25px;
+      }
+    }
+  }
+  .complete {
+    .back,
+    .action {
+      margin-top: 25px;
+    }
+    .action {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+  }
+}
+
+.button {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+  color: $green;
+
+  .icon {
+    width: 18px;
+    height: 18px;
+    transition: all 0.6s;
+  }
+  p {
+    position: relative;
+    text-transform: lowercase;
+    transition: 0.5s;
+    transition-delay: 0s;
+    &::after {
+      position: absolute;
+      content: "";
+      bottom: 0;
+      left: 0px;
+      right: 0px;
+      height: 1px;
+      opacity: 0;
+      background-color: $green;
+      transform: translateY(8px);
+      transition: all 0.4s;
+      transition-delay: 0s;
+      transition-timing-function: cubic-bezier(0, 0, 0, 1);
+    }
+  }
+
+  &:hover {
+    .icon {
+      transform: translateX(-12px);
+      opacity: 0;
+    }
+    p {
+      transform: translateX(-8px);
+      transition-delay: 0.2s;
+      &::after {
+        transform: translateY(0px);
+        opacity: 1;
+        transition-delay: 0.2s;
+      }
+    }
+  }
+}
+
+.photo {
+  height: 100%;
+  @media (max-width: $mobile) {
+    display: none;
+  }
+  .image {
+    height: 100%;
+  }
+}
+
+.green {
+  color: $green;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba($color: #000000, $alpha: 0.75);
+}

@@ -1,0 +1,206 @@
+@import "../styles/variables";
+
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 25px;
+  @media (max-width: $tablet) {
+    padding: 10px;
+  }
+  .block {
+    position: relative;
+    padding: 0 10px;
+    z-index: 5;
+    background-color: white;
+    border-radius: $radiusblock;
+    height: 100%;
+    width: 100%;
+    max-width: 1500px;
+    max-height: fit-content;
+    @media (max-width: $tablet) {
+      padding: 0;
+      overflow: hidden;
+    }
+    .content {
+      display: flex;
+      flex-direction: column;
+      gap: 50px;
+      padding: 20px 10px;
+      width: 100%;
+      height: 100%;
+      max-height: fit-content;
+      overflow-y: auto;
+      &::-webkit-scrollbar {
+        width: 6px;
+        @media (max-width: $tablet) {
+          display: none;
+        }
+      }
+      &::-webkit-scrollbar-track {
+        background-color: transparent;
+        margin: $radiusblock;
+      }
+      &::-webkit-scrollbar-thumb {
+        background-color: $green;
+        border-radius: 5px;
+      }
+      @media (max-width: $tablet) {
+        padding: 0px;
+        overscroll-behavior: none;
+      }
+      .head {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        @media (max-width: $tablet) {
+          display: flex;
+          flex-direction: column-reverse;
+        }
+        .info {
+          display: flex;
+          flex-direction: column;
+          align-items: flex-start;
+          justify-content: center;
+          padding: 25px;
+          gap: 30px;
+          .detail {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 15px;
+            .time {
+              display: flex;
+              align-items: center;
+              height: 50px;
+              border-radius: 25px;
+              padding-left: 20px;
+              padding-right: 25px;
+              background-color: rgba($color: #000000, $alpha: 0.6);
+              .text {
+                position: relative;
+                padding-left: 15px;
+                color: white;
+                &::before {
+                  position: absolute;
+                  content: "";
+                  left: 0;
+                  bottom: 10px;
+                  height: 5px;
+                  width: 5px;
+                  border-radius: 50%;
+                  background-color: $orange;
+                }
+              }
+            }
+          }
+        }
+        .photo {
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          height: 500px;
+          border-radius: $radiusblock;
+          overflow: hidden;
+          @media (max-width: $tablet) {
+            border-radius: 0;
+          }
+          .image {
+            width: 100%;
+            min-height: 100%;
+          }
+        }
+      }
+      .plan {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        align-items: center;
+        gap: 25px;
+        @media (max-width: $tablet) {
+          display: flex;
+          flex-direction: column-reverse;
+          width: 100%;
+        }
+        .map {
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          .image {
+            width: 100%;
+          }
+        }
+        .list {
+          display: flex;
+          flex-direction: column;
+          gap: 40px;
+          margin: 50px 0;
+          @media (max-width: $tablet) {
+            width: 100%;
+            padding: 0px 25px;
+            margin: 0;
+          }
+          .title {
+            font-weight: 600;
+            margin-bottom: 20px;
+            font-size: 1.2rem;
+          }
+          .logo {
+            margin-bottom: 10px;
+            @media (max-width: $tablet) {
+              max-width: 150px;
+            }
+          }
+          ul {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+            padding-left: 25px;
+            li {
+              margin-top: 10px;
+              list-style: disc;
+            }
+          }
+        }
+      }
+    }
+    .close {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      top: 25px;
+      right: 30px;
+      width: 45px;
+      height: 45px;
+      z-index: 10;
+      border-radius: $radiusblock;
+      color: #000000;
+      @media (max-width: $tablet) {
+        top: 10px;
+        right: 10px;
+      }
+      .icon {
+        width: 25px;
+        height: 25px;
+      }
+    }
+  }
+}
+
+.green {
+  color: $green;
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  background-color: rgba($color: #000000, $alpha: 0.5);
+}

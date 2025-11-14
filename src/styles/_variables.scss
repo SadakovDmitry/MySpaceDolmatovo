@@ -1,0 +1,29 @@
+// Breakpoints
+$large: 1920px;
+$medium: 1440px;
+$tablet: 1025px;
+$mobile: 600px;
+$pager: 350px;
+
+// Colors
+$orange: #ff7412;
+$darkorange: #c75300;
+$lightorange: #f9ebe1;
+$green: #058561;
+$white: #ffffff;
+$black: #000000;
+$lightgray: #f4f1f1;
+$gray: #a5a5a5;
+
+// other
+$radiusblock: 20px;
+
+@mixin padding-block($ratio: 1) {
+  padding: 40px * $ratio;
+  @media (max-width: $tablet) {
+    padding: 30px * $ratio;
+  }
+  @media (max-width: $mobile) {
+    padding: 20px * $ratio;
+  }
+}

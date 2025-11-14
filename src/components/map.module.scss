@@ -1,0 +1,77 @@
+@import "../styles/variables";
+
+.container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  padding: 25px 50px;
+  @media (max-width: $tablet) {
+    padding: 10px;
+  }
+  .block {
+    position: relative;
+    z-index: 5;
+    overflow: hidden;
+    background-color: white;
+    border-radius: $radiusblock;
+    height: 100%;
+    width: 100%;
+    @media (max-width: $mobile) {
+      max-height: none;
+      background-color: transparent;
+
+      display: flex;
+      align-items: center;
+    }
+    iframe {
+      width: 100%;
+      height: 100%;
+    }
+    .close {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      top: 0px;
+      right: 0px;
+      padding: 0px 20px;
+      padding-left: 25px;
+      height: 45px;
+      z-index: 10;
+      border-radius: 0 $radiusblock;
+      background-color: $green;
+      color: white;
+      @media (max-width: $tablet) {
+        top: auto;
+        left: 0px;
+        height: 50px;
+        bottom: 0px;
+        border-radius: 0;
+      }
+      .icon {
+        width: 20px;
+        height: 20px;
+      }
+    }
+  }
+}
+
+.background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  height: 100%;
+  width: 100%;
+  background-color: rgba($color: #000000, $alpha: 0.5);
+}
